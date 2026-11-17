@@ -938,7 +938,7 @@ Camera:
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 8400000, guid: 26718da5ada1afc46be321ab4d1f3060, type: 2}
   m_TargetDisplay: 0
-  m_TargetEye: 3
+  m_TargetEye: 0
   m_HDR: 1
   m_AllowMSAA: 0
   m_AllowDynamicResolution: 0
@@ -1843,7 +1843,7 @@ Camera:
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
-  m_TargetEye: 3
+  m_TargetEye: 0
   m_HDR: 0
   m_AllowMSAA: 0
   m_AllowDynamicResolution: 0
@@ -4509,7 +4509,7 @@ Camera:
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 8400000, guid: a484de66f6bbfbd43952389655a7cb54, type: 2}
   m_TargetDisplay: 0
-  m_TargetEye: 3
+  m_TargetEye: 0
   m_HDR: 0
   m_AllowMSAA: 0
   m_AllowDynamicResolution: 0
@@ -4643,6 +4643,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 2953195090734261185, guid: 828a53ee1a4d0504591c74dfeb2a900b, type: 3}
   m_PrefabInstance: {fileID: 344603498913092946}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2094531504 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2989257929120380656, guid: 828a53ee1a4d0504591c74dfeb2a900b, type: 3}
+  m_PrefabInstance: {fileID: 344603498913092946}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d98847cba3ea9148a90162d41c125b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PcInterface
 --- !u!1 &2097302635
 GameObject:
   m_ObjectHideFlags: 0
@@ -5777,6 +5788,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1520323742329390171, guid: fac52b34cfa9c374bab30a96c2cdd3d3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 1520323742329390171, guid: fac52b34cfa9c374bab30a96c2cdd3d3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2094531504}
+    - target: {fileID: 1520323742329390171, guid: fac52b34cfa9c374bab30a96c2cdd3d3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: PhotoshopApp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1520323742329390171, guid: fac52b34cfa9c374bab30a96c2cdd3d3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: PcInterface, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 1627643779345213366, guid: fac52b34cfa9c374bab30a96c2cdd3d3, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -5929,10 +5956,6 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 1962203138}
-    - target: {fileID: 2735582735016216895, guid: fac52b34cfa9c374bab30a96c2cdd3d3, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 3020825868484318373, guid: fac52b34cfa9c374bab30a96c2cdd3d3, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
