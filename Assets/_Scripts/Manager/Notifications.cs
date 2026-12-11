@@ -1,10 +1,11 @@
 using Cysharp.Threading.Tasks;
+using Unity.Localization;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
-using UnityEngine.Localization;
 
-public class Notifications : MonoBehaviour
+public partial class Notifications : MonoBehaviour
 {
-    public static Notifications instance;
+    [AutoStaticsCleanup] public static Notifications instance;
 
     [SerializeField] private NotificationPopup prefab;
     [SerializeField] private Transform parent;
@@ -20,7 +21,7 @@ public class Notifications : MonoBehaviour
 
     public async UniTaskVoid ShowPopup(LocalizedString message)
     {
-        (await Extensions.AsyncInstantiate(prefab, parent)).Init(await message.GetLocalizedStringAsync());
+        (await Extensions.AsyncInstantiate(prefab, parent)).Init(message.GetLocalizedString());
         source.PlayOneShot(clip);
     }
 }

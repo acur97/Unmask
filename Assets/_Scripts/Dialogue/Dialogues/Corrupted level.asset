@@ -15,8 +15,7 @@ MonoBehaviour:
   isRandom: 1
   disableMovement: 0
   dialogues:
-  - dialogue: "Aun esta muy corrupto este archivo     \nMejor intentemos el anterior! "
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -25,6 +24,18 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 59724726272
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []

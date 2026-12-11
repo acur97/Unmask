@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 public class LeanTester : MonoBehaviour
@@ -27,15 +28,15 @@ public class LeanTester : MonoBehaviour
 #endif
 }
 
-public class LeanTest : object
+public partial class LeanTest : object
 {
-    public static int expected = 0;
-    private static int tests = 0;
-    private static int passes = 0;
+    [AutoStaticsCleanup] public static int expected = 0;
+    [AutoStaticsCleanup] private static int tests = 0;
+    [AutoStaticsCleanup] private static int passes = 0;
 
-    public static float timeout = 15f;
-    public static bool timeoutStarted = false;
-    public static bool testsFinished = false;
+    [AutoStaticsCleanup] public static float timeout = 15f;
+    [AutoStaticsCleanup] public static bool timeoutStarted = false;
+    [AutoStaticsCleanup] public static bool testsFinished = false;
 
     public static void debug(string name, bool didPass, string failExplaination = null)
     {

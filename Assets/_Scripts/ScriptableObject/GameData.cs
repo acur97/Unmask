@@ -1,6 +1,6 @@
 using System;
+using Unity.Localization;
 using UnityEngine;
-using UnityEngine.Localization;
 
 public static class Hash
 {
@@ -107,7 +107,7 @@ public class GameData : ScriptableObject
 
     public void Tutorial_StartSliderAnimation()
     {
-        animateSliderId = LeanTween.value(1, 10, 2).setLoopPingPong().setOnUpdate(Tutorial_SliderAnimation).id;
+        animateSliderId = LeanTween.value(10, 1, 2).setLoopPingPong().setOnUpdate(Tutorial_SliderAnimation).id;
     }
     private void Tutorial_SliderAnimation(float value)
     {
@@ -116,7 +116,7 @@ public class GameData : ScriptableObject
     public void Tutorial_EndSliderAnimation()
     {
         LeanTween.cancel(animateSliderId);
-        PhotoshopInterface.instance.sizeSlider.value = 1;
+        PhotoshopInterface.instance.sizeSlider.value = 10;
     }
     #endregion
 }

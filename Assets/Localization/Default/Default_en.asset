@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Default_en
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: en
+  m_SharedData: {fileID: 11400000, guid: c82b15f044530784796df778590b3511, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 3653753260119949324
+  - rid: 3653753260119949325
+  - rid: 3653753260119949326
+  - rid: 3653753260119949327
+  - rid: 3653753260119949328
+  references:
+    version: 2
+    RefIds:
+    - rid: 3653753260119949324
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 572528721920
+        m_Metadata:
+          m_Items: []
+        m_Value: Continue >>
+    - rid: 3653753260119949325
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 39248138797056
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Time left: {minutes}:{seconds:00}'
+    - rid: 3653753260119949326
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 39393353990144
+        m_Metadata:
+          m_Items: []
+        m_Value: --:--
+    - rid: 3653753260119949327
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 39532411944960
+        m_Metadata:
+          m_Items: []
+        m_Value: ERROR 404
+    - rid: 3653753260119949328
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 636821446787072
+        m_Metadata:
+          m_Items: []
+        m_Value: EN

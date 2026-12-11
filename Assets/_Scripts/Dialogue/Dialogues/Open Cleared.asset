@@ -15,8 +15,7 @@ MonoBehaviour:
   isRandom: 1
   disableMovement: 0
   dialogues:
-  - dialogue: Que bonito!
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -25,14 +24,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 972384305152
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: :3
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -41,14 +51,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1098624466944
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Guauu!
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -57,14 +78,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1199094824960
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Re bonito
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -73,14 +105,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1284352442368
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Que lindo!
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -89,6 +132,18 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1357027147776
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []

@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Limiters_es
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: es
+  m_SharedData: {fileID: 11400000, guid: d532b72e02976e94c9464d536e824dd1, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 3653753260119949387
+  - rid: 3653753260119949388
+  - rid: 3653753260119949389
+  references:
+    version: 2
+    RefIds:
+    - rid: 3653753260119949387
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 32776323072
+        m_Metadata:
+          m_Items: []
+        m_Value: '<color=#FF0000><b>"Cuidado"</b></color> La CPU se esta recalentando!
+
+
+          Deja que se enfrie'
+    - rid: 3653753260119949388
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 63986139136
+        m_Metadata:
+          m_Items: []
+        m_Value: '<color=#B700FF><b>"Calma"</b></color> Tu disco duro no va tan rapido!
+
+
+          Mas lento'
+    - rid: 3653753260119949389
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 94269014016
+        m_Metadata:
+          m_Items: []
+        m_Value: '<color=#FF5500><b>"Peligro"</b></color> Llenaste la memoria RAM!
+
+
+          De a poco que esta cara'

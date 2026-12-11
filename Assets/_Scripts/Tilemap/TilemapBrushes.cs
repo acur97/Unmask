@@ -1,23 +1,24 @@
 using Cysharp.Threading.Tasks;
 using System;
 using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 using UnityEngine.UI;
 
-public class TilemapBrushes : MonoBehaviour
+public partial class TilemapBrushes : MonoBehaviour
 {
+    [AutoStaticsCleanup] public static bool CanDraw = false;
+    [AutoStaticsCleanup] public static int BrushSize = 10;
+    [AutoStaticsCleanup] public static Action UpdatedBrushSize;
+    [AutoStaticsCleanup] public static Vector3 WorldTilePosition = new();
+
     [SerializeField] private GameData data;
     [SerializeField] private Tilemap prefab;
 
     [Space]
     [SerializeField] private bool debugLogs;
     [SerializeField] private bool limits = true;
-
-    public static bool CanDraw = false;
-    public static int BrushSize = 1;
-    public static Action UpdatedBrushSize;
-    public static Vector3 WorldTilePosition = new();
 
     [Space]
     [SerializeField] private Tilemap tilemap;
@@ -66,7 +67,7 @@ public class TilemapBrushes : MonoBehaviour
         GameManager.OnWinLevel += ClearAllTiles;
         GameManager.OnCloseLevel += CloseLevel;
 
-        BrushSize = 1;
+        BrushSize = 10;
 
         CloseLevel();
     }

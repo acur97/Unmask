@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Photoshop_en
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: en
+  m_SharedData: {fileID: 11400000, guid: c0edd6a5fcdde0b428f31cb7f68b5a25, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 3653753260119949422
+  - rid: 3653753260119949423
+  - rid: 3653753260119949424
+  - rid: 3653753260119949425
+  - rid: 3653753260119949426
+  - rid: 3653753260119949427
+  - rid: 3653753260119949428
+  - rid: 3653753260119949429
+  - rid: 3653753260119949430
+  - rid: 3653753260119949431
+  - rid: 3653753260119949432
+  - rid: 3653753260119949433
+  - rid: 3653753260119949434
+  - rid: 3653753260119949435
+  - rid: 3653753260119949436
+  - rid: 3653753260119949437
+  - rid: 3653753260119949438
+  references:
+    version: 2
+    RefIds:
+    - rid: 3653753260119949422
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1151770492928
+        m_Metadata:
+          m_Items: []
+        m_Value: File
+    - rid: 3653753260119949423
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2401295597568
+        m_Metadata:
+          m_Items: []
+        m_Value: Edit
+    - rid: 3653753260119949424
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2469360762880
+        m_Metadata:
+          m_Items: []
+        m_Value: Image
+    - rid: 3653753260119949425
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2543172124672
+        m_Metadata:
+          m_Items: []
+        m_Value: Layer
+    - rid: 3653753260119949426
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2855844904960
+        m_Metadata:
+          m_Items: []
+        m_Value: Text
+    - rid: 3653753260119949427
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2955484790784
+        m_Metadata:
+          m_Items: []
+        m_Value: Select
+    - rid: 3653753260119949428
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3014104383488
+        m_Metadata:
+          m_Items: []
+        m_Value: Filter
+    - rid: 3653753260119949429
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3073109852160
+        m_Metadata:
+          m_Items: []
+        m_Value: View
+    - rid: 3653753260119949430
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3143821623296
+        m_Metadata:
+          m_Items: []
+        m_Value: Plugins
+    - rid: 3653753260119949431
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3288780963840
+        m_Metadata:
+          m_Items: []
+        m_Value: Window
+    - rid: 3653753260119949432
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3361141096448
+        m_Metadata:
+          m_Items: []
+        m_Value: Help
+    - rid: 3653753260119949433
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 4816107405312
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Size:'
+    - rid: 3653753260119949434
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 5219905634304
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Opacity:'
+    - rid: 3653753260119949435
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 39356943237120
+        m_Metadata:
+          m_Items: []
+        m_Value: '{fileTitle} 100% (Layer 1, RGB/8#)'
+    - rid: 3653753260119949436
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 40018343034880
+        m_Metadata:
+          m_Items: []
+        m_Value: Channels
+    - rid: 3653753260119949437
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 40115231457280
+        m_Metadata:
+          m_Items: []
+        m_Value: Paths
+    - rid: 3653753260119949438
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 40264661925888
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal

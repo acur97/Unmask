@@ -1,5 +1,6 @@
 //namespace DentedPixel{
 using System;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 /**
@@ -30,7 +31,7 @@ using UnityEngine;
 * @class LTDescr
 * @constructor
 */
-public class LTDescr
+public partial class LTDescr
 {
     public bool toggle;
     public bool useEstimatedTime;
@@ -1129,9 +1130,9 @@ public class LTDescr
         }
     }
 
-    public static float val;
-    public static float dt;
-    public static Vector3 newVect;
+    [AutoStaticsCleanup] public static float val;
+    [AutoStaticsCleanup] public static float dt;
+    [AutoStaticsCleanup] public static Vector3 newVect;
 
     /**
 	* If you need a tween to happen immediately instead of waiting for the next Update call, you can force it with this method

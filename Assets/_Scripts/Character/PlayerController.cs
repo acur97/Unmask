@@ -1,10 +1,11 @@
 using Cysharp.Threading.Tasks;
 using System.Threading;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
-public class PlayerController : MonoBehaviour
+public partial class PlayerController : MonoBehaviour
 {
-    public static PlayerController instance;
+    [AutoStaticsCleanup] public static PlayerController instance;
 
     [SerializeField] private GameData data;
 

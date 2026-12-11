@@ -40,33 +40,42 @@ MonoBehaviour:
   limiter_timeToCpu: 4
   limiter_textCpu:
     m_TableReference:
-      m_TableCollectionName: GUID:8cff0f2fffe01a64084e58939ea3bbbc
+      m_TableCollectionName: 
+      m_TableCollectionNameGuid: 4b33a290b822d13438668e8ae19b69ba
+    m_LocaleOverride:
+      m_Code: 
+    m_EnableFallback: 1
     m_TableEntryReference:
       m_KeyId: 32776323072
       m_Key: 
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
+    m_LocalVariables:
+      m_Variables: []
   limiter_speedToHdd: 8
   limiter_textHdd:
     m_TableReference:
-      m_TableCollectionName: GUID:8cff0f2fffe01a64084e58939ea3bbbc
+      m_TableCollectionName: 
+      m_TableCollectionNameGuid: 4b33a290b822d13438668e8ae19b69ba
+    m_LocaleOverride:
+      m_Code: 
+    m_EnableFallback: 1
     m_TableEntryReference:
       m_KeyId: 63986139136
       m_Key: 
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
+    m_LocalVariables:
+      m_Variables: []
   limiter_distanceToRam: 200
   limiter_textRam:
     m_TableReference:
-      m_TableCollectionName: GUID:8cff0f2fffe01a64084e58939ea3bbbc
+      m_TableCollectionName: 
+      m_TableCollectionNameGuid: 4b33a290b822d13438668e8ae19b69ba
+    m_LocaleOverride:
+      m_Code: 
+    m_EnableFallback: 1
     m_TableEntryReference:
       m_KeyId: 94269014016
       m_Key: 
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
+    m_LocalVariables:
+      m_Variables: []
   bugs_closeDistance: 1.25
   bugs_contactDistance: 0.7
   character_speed: 0.06

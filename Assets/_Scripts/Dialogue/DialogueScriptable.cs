@@ -1,12 +1,12 @@
 using System;
+using Unity.Localization;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.Localization;
 
 [Serializable]
 public struct Dialogue
 {
-    public LocalizedString text;
+    public LocalizedString dialogue;
     public UnityEvent onStart;
     public UnityEvent onFinish;
 }

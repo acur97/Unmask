@@ -1,13 +1,14 @@
 using Cysharp.Threading.Tasks;
 using System.Threading;
 using TMPro;
+using Unity.Localization;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
-using UnityEngine.Localization;
 using UnityEngine.UI;
 
-public class CharacterDialogue : MonoBehaviour
+public partial class CharacterDialogue : MonoBehaviour
 {
-    public static CharacterDialogue instance;
+    [AutoStaticsCleanup] public static CharacterDialogue instance;
 
     [SerializeField] private GameData data;
 
@@ -192,7 +193,7 @@ public class CharacterDialogue : MonoBehaviour
         if (currentDialogue.isRandom)
         {
             dialogueIndex = currentDialogue.dialogues.Length - 1;
-            SetText(currentDialogue.dialogues[Random.Range(0, currentDialogue.dialogues.Length)].text).Forget();
+            SetText(currentDialogue.dialogues[Random.Range(0, currentDialogue.dialogues.Length)].dialogue);
         }
         else
         {
@@ -219,7 +220,7 @@ public class CharacterDialogue : MonoBehaviour
 
         currentDialogue.dialogues[dialogueIndex].onStart?.Invoke();
 
-        SetText(currentDialogue.dialogues[dialogueIndex].text).Forget();
+        SetText(currentDialogue.dialogues[dialogueIndex].dialogue);
     }
 
     private void FinishConversation()
@@ -229,12 +230,12 @@ public class CharacterDialogue : MonoBehaviour
         tweenId = LeanTween.alphaCanvas(canvasGroup, 0, 0.2f).setOnComplete(DisablePanel).id;
     }
 
-    private async UniTaskVoid SetText(LocalizedString newText)
+    private void SetText(LocalizedString newText)
     {
         isAnimating = true;
         isFinished = false;
 
-        title = await newText.GetLocalizedStringAsync();
+        title = newText.GetLocalizedString();
         titlePart = string.Empty;
         text.SetText(titlePart);
         titleLength = title.Length;
@@ -256,10 +257,10 @@ public class CharacterDialogue : MonoBehaviour
         else
             source.PlayOneShot(clip);
 
-        await AnimateText();
+        AnimateText().Forget();
     }
 
-    private async UniTask AnimateText()
+    private async UniTaskVoid AnimateText()
     {
         titleIndex = 0;
 

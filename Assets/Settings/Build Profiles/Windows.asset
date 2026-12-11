@@ -46,11 +46,14 @@ MonoBehaviour:
   m_PreloadShadersBatchTimeLimit: -1
   m_ShaderBuildSettings:
     keywordDeclarationOverrides: []
+    fastBuildMode: 0
     defines: []
     numInternalDefines: 0
     compilerSettings:
     - graphicsAPI: 18
       compilerToolchainOverride: 2
+      optimizationLevel: 4
+      enableDebugSymbols: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69,8 +72,7 @@ MonoBehaviour:
   m_PlatformId: 4e3c793746204150860bf175a9a41a05
   m_PlatformBuildProfile:
     rid: 67953533163405539
-  m_ActivePlatformGuid: 
-  m_AdditionalPlatformBuildSettings: []
+  m_SelectedPlatformGuid: 
   m_OverrideGlobalSceneList: 0
   m_Scenes: []
   m_HasScriptingDefines: 0
@@ -97,7 +99,7 @@ MonoBehaviour:
         m_CompressionType: 3
         m_InstallInBuildFolder: 0
         m_InsightsSettingsContainer:
-          m_BuildProfileEngineDiagnosticsState: 2
+          m_BuildProfileEngineDiagnosticsState: 0
         m_AdaptivePerformanceEnabled: 0
         m_WindowsBuildAndRunDeployTarget: 0
         m_Architecture: 0

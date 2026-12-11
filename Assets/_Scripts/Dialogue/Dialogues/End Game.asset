@@ -15,8 +15,7 @@ MonoBehaviour:
   isRandom: 0
   disableMovement: 1
   dialogues:
-  - dialogue: "Lo logramos Usuario-kun!                 \n\nTodos tus dibujos quedaron salvados          \nMuchas gracias :3"
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -25,14 +24,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 579684204544
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Puedes volver a ver tus dibujos en cualquier momento.
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -41,6 +51,18 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 698479476736
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []

@@ -1,9 +1,10 @@
+using Unity.Localization;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
-using UnityEngine.Localization.Settings;
 
-public class LocalizationChanger : MonoBehaviour
+public partial class LocalizationChanger : MonoBehaviour
 {
-    public static LocalizationChanger instance;
+    [AutoStaticsCleanup] public static LocalizationChanger instance;
 
     private void Awake()
     {
@@ -22,12 +23,9 @@ public class LocalizationChanger : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.F2))
         {
-            string current = LocalizationSettings.SelectedLocale.Identifier.Code;
-
-            string next = current == "es" ? "en" : "es";
-
             LocalizationSettings.SelectedLocale =
-                LocalizationSettings.AvailableLocales.GetLocale(next);
+                LocalizationSettings.Instance.GetLocale(new LocaleIdentifier(
+                    LocalizationSettings.SelectedLocale.Identifier.Code == "es" ? "en" : "es"));
         }
     }
 }

@@ -15,8 +15,7 @@ MonoBehaviour:
   isRandom: 1
   disableMovement: 0
   dialogues:
-  - dialogue: "\xA1Ten cuidado usuario-kun!"
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -25,14 +24,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 2412767019008
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Cuidado!!!
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -41,14 +51,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 2494430117888
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: "\xA1Una corrupci\xF3n!"
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -57,14 +78,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 2557353066496
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Oooh noo ...
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -73,14 +105,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 2639943106560
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Hasta aqui llegamos usuario-kun :c
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -89,14 +132,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 2713729302528
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: "\xA1Usuario-kun!"
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -105,14 +159,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 2800220045312
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Tengo miedooo TnT
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -121,14 +186,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 2945040973824
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: ":\xB4c"
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -137,14 +213,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 3039609946112
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: "Usuario-kun.... detente! ( / \xB0\u0414 \xB0;) /"
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -153,6 +240,18 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 3084979732480
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []

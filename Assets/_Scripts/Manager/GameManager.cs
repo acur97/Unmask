@@ -1,20 +1,21 @@
 using Cysharp.Threading.Tasks;
 using System;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-public class GameManager : MonoBehaviour
+public partial class GameManager : MonoBehaviour
 {
-    public static bool readyIntro = false;
-    public static GameManager instance;
+    [AutoStaticsCleanup] public static bool readyIntro = false;
+    [AutoStaticsCleanup] public static GameManager instance;
 
-    public static Action<int, bool> OnPrepareLevel;
-    public static int CurrentLevel;
-    public static bool IsPlaying;
-    public static Action OnWinLevel;
-    public static Action OnLoseLevel;
-    public static Action OnCloseLevel;
+    [AutoStaticsCleanup] public static Action<int, bool> OnPrepareLevel;
+    [AutoStaticsCleanup] public static int CurrentLevel;
+    [AutoStaticsCleanup] public static bool IsPlaying;
+    [AutoStaticsCleanup] public static Action OnWinLevel;
+    [AutoStaticsCleanup] public static Action OnLoseLevel;
+    [AutoStaticsCleanup] public static Action OnCloseLevel;
 
     [SerializeField] private GameData data;
     [SerializeField] private Graphic blackFade;

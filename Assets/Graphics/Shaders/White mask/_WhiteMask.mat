@@ -45,6 +45,9 @@ Material:
     - _ColorMask: 15
     - _ENUM: 0
     - _Float: 2
+    - _Fuzziness: 1
+    - _OUTLINE: 0
+    - _Range: 0.25
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0

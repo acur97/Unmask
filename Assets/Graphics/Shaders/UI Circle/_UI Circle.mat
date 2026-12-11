@@ -42,7 +42,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _ColorMask: 15
-    - _Distance: 0.9
+    - _Distance: 0.90000004
     - _Float: 0
     - _Radius: 0
     - _Stencil: 0

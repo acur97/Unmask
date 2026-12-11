@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19400, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Localization Settings
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.LocalizationSettings
+  m_AvailableLocales:
+  - rid: 3653753260119949316
+  - rid: 3653753260119949317
+  m_ProjectLocaleCode: es
+  m_ResourceDatabase:
+    rid: 3653753260119949312
+  m_StartupSelectors:
+  - rid: 3653753260119949313
+  - rid: 3653753260119949460
+  - rid: 3653753260119949314
+  m_PreferredLoading: 0
+  m_SmartStringsSettings: {fileID: 11400000, guid: e0d960b9192d85a4abc6b43d63a3dc08, type: 2}
+  m_PreloadBehavior: 1
+  m_PreloadTables: []
+  m_DeferInitialization: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 3653753260119949312
+      type: {class: ResourceDatabase, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_AssetProvider:
+          m_Providers:
+          - rid: 3653753260119949318
+          m_Selected:
+            rid: 3653753260119949318
+    - rid: 3653753260119949313
+      type: {class: CommandLineLocaleSelector, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_CommandLineArgument: -language=
+    - rid: 3653753260119949314
+      type: {class: SystemLocaleSelector, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data: 
+    - rid: 3653753260119949316
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: es
+        m_LocaleName: Spanish (es)
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 3653753260119949317
+      type: {class: Locale, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_Code: en
+        m_LocaleName: English (en)
+        m_FallbackCode: 
+        m_Enabled: 1
+    - rid: 3653753260119949318
+      type: {class: ReferencedAssetProvider, ns: Unity.Localization.Providers, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_ByAddress:
+        - key: 3ca4dbdee952957458b1d37980d15751_en
+          value: {fileID: 11400000, guid: d843565c63d673748b603f90dd2b6c7a, type: 2}
+        - key: 3ca4dbdee952957458b1d37980d15751_es
+          value: {fileID: 11400000, guid: f1015b03f8f3d694781f7f55768b3059, type: 2}
+        - key: 4b33a290b822d13438668e8ae19b69ba_en
+          value: {fileID: 11400000, guid: d3730ae7698d72b48a7c6b20b4cdca13, type: 2}
+        - key: 4b33a290b822d13438668e8ae19b69ba_es
+          value: {fileID: 11400000, guid: 3fc2f07b66bf7e644baa8376085ad913, type: 2}
+        - key: 63d738186e1635548a8ba64066662de6_en
+          value: {fileID: 11400000, guid: 2db9ca9dec8e06447967433fd639462e, type: 2}
+        - key: 63d738186e1635548a8ba64066662de6_es
+          value: {fileID: 11400000, guid: 2abb2b1c0f295a646bda33170efaa1a2, type: 2}
+        - key: 74679cfcc076cf84ba68d51b2f40a324_en
+          value: {fileID: 11400000, guid: a2b5cdd9a9dc94944be58aca3df169e1, type: 2}
+        - key: 74679cfcc076cf84ba68d51b2f40a324_es
+          value: {fileID: 11400000, guid: ff5111ae777f3d54ea55407216aa6000, type: 2}
+        - key: Default_en
+          value: {fileID: 11400000, guid: a2b5cdd9a9dc94944be58aca3df169e1, type: 2}
+        - key: Default_es
+          value: {fileID: 11400000, guid: ff5111ae777f3d54ea55407216aa6000, type: 2}
+        - key: Dialogues Abust_en
+          value: {fileID: 11400000, guid: 4e1822488702eb94dbcae2bb58dde529, type: 2}
+        - key: Dialogues Abust_es
+          value: {fileID: 11400000, guid: eec1314a216e8ab4bbafff336b057445, type: 2}
+        - key: Limiters_en
+          value: {fileID: 11400000, guid: d3730ae7698d72b48a7c6b20b4cdca13, type: 2}
+        - key: Limiters_es
+          value: {fileID: 11400000, guid: 3fc2f07b66bf7e644baa8376085ad913, type: 2}
+        - key: Pc_en
+          value: {fileID: 11400000, guid: d843565c63d673748b603f90dd2b6c7a, type: 2}
+        - key: Pc_es
+          value: {fileID: 11400000, guid: f1015b03f8f3d694781f7f55768b3059, type: 2}
+        - key: Photoshop_en
+          value: {fileID: 11400000, guid: 2db9ca9dec8e06447967433fd639462e, type: 2}
+        - key: Photoshop_es
+          value: {fileID: 11400000, guid: 2abb2b1c0f295a646bda33170efaa1a2, type: 2}
+        - key: f4a21570c259ab04fb0a34f03ed4cac9_en
+          value: {fileID: 11400000, guid: 4e1822488702eb94dbcae2bb58dde529, type: 2}
+        - key: f4a21570c259ab04fb0a34f03ed4cac9_es
+          value: {fileID: 11400000, guid: eec1314a216e8ab4bbafff336b057445, type: 2}
+        m_OwnedAddresses:
+        - 3ca4dbdee952957458b1d37980d15751_en
+        - 3ca4dbdee952957458b1d37980d15751_es
+        - 4b33a290b822d13438668e8ae19b69ba_en
+        - 4b33a290b822d13438668e8ae19b69ba_es
+        - 63d738186e1635548a8ba64066662de6_en
+        - 63d738186e1635548a8ba64066662de6_es
+        - 74679cfcc076cf84ba68d51b2f40a324_en
+        - 74679cfcc076cf84ba68d51b2f40a324_es
+        - Default_en
+        - Default_es
+        - Dialogues Abust_en
+        - Dialogues Abust_es
+        - Limiters_en
+        - Limiters_es
+        - Pc_en
+        - Pc_es
+        - Photoshop_en
+        - Photoshop_es
+        - f4a21570c259ab04fb0a34f03ed4cac9_en
+        - f4a21570c259ab04fb0a34f03ed4cac9_es
+    - rid: 3653753260119949460
+      type: {class: PlayerPrefLocaleSelector, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_PlayerPreferenceKey: selected-locale

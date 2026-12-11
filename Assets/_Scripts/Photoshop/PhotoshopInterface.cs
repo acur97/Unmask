@@ -1,13 +1,13 @@
 using TMPro;
+using Unity.Localization.Components;
+using Unity.Scripting.LifecycleManagement;
+using Unity.SmartStrings.PersistentVariables;
 using UnityEngine;
-using UnityEngine.Localization.Components;
-using UnityEngine.Localization.SmartFormat.Extensions;
-using UnityEngine.Localization.SmartFormat.PersistentVariables;
 using UnityEngine.UI;
 
-public class PhotoshopInterface : MonoBehaviour
+public partial class PhotoshopInterface : MonoBehaviour
 {
-    public static PhotoshopInterface instance;
+    [AutoStaticsCleanup] public static PhotoshopInterface instance;
 
     [SerializeField] private GameData data;
 
@@ -44,6 +44,10 @@ public class PhotoshopInterface : MonoBehaviour
 
     private const string _px = "{0} px";
 
+    private IntVariable minutesVariable;
+    private IntVariable secondsVariable;
+    private StringVariable titleVariable;
+
     private void Awake()
     {
         instance = this;
@@ -56,6 +60,18 @@ public class PhotoshopInterface : MonoBehaviour
 
         toolsUpPopup.gameObject.SetActive(false);
         toolsUpPopup.alpha = 0;
+
+        IVariableGroup timerVariables = timerEvent.StringReference.LocalVariables;
+        timerVariables.TryGetValue("minutes", out IVariable min);
+        timerVariables.TryGetValue("seconds", out IVariable sec);
+
+        minutesVariable = min as IntVariable;
+        secondsVariable = sec as IntVariable;
+
+
+        IVariableGroup titleVariables = fileTitleEvent.StringReference.LocalVariables;
+        titleVariables.TryGetValue("fileTitle", out IVariable title);
+        titleVariable = title as StringVariable;
     }
 
     private void OnDestroy()
@@ -92,7 +108,7 @@ public class PhotoshopInterface : MonoBehaviour
         {
             GameManager.instance.LoseLevel();
 
-            timerEvent.SetEntry("Programs_TimeLeft_Error");
+            timerEvent.StringReference.TableEntryReference = "Programs_TimeLeft_Error";
         }
     }
 
@@ -105,11 +121,9 @@ public class PhotoshopInterface : MonoBehaviour
         {
             prevSecs = secs;
 
-            using (PersistentVariablesSource.UpdateScope())
-            {
-                (timerEvent.StringReference["minutes"] as IntVariable).Value = minutes;
-                (timerEvent.StringReference["seconds"] as IntVariable).Value = secs;
-            }
+            minutesVariable.Value = minutes;
+            secondsVariable.Value = secs;
+            timerEvent.StringReference.RefreshString();
         }
         else
         {
@@ -122,10 +136,11 @@ public class PhotoshopInterface : MonoBehaviour
         realImage1.sprite = data.levels[level].image;
         realImage2.sprite = data.levels[level].image;
 
-        (fileTitleEvent.StringReference["fileTitle"] as StringVariable).Value = data.levels[level].fileName;
+        titleVariable.Value = data.levels[level].fileName;
+        fileTitleEvent.StringReference.RefreshString();
 
         timeLeft = data.levels[level].timer;
-        timerEvent.SetEntry("Programs_TimeLeft");
+        timerEvent.StringReference.TableEntryReference = "Programs_TimeLeft";
         timer.color = timerGoodColor;
         prevSecs = -1;
 
@@ -175,6 +190,6 @@ public class PhotoshopInterface : MonoBehaviour
         started = false;
 
         circleClose.SetActive(false);
-        timerEvent.SetEntry("Programs_TimeLeft_Zero");
+        timerEvent.StringReference.TableEntryReference = "Programs_TimeLeft_Zero";
     }
 }

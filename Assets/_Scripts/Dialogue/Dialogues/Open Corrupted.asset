@@ -15,8 +15,7 @@ MonoBehaviour:
   isRandom: 1
   disableMovement: 0
   dialogues:
-  - dialogue: Recuerda las corrupciones!
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -25,14 +24,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1489948835840
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Ve con cuidado
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -41,14 +51,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1645633011712
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: Yo te ire avisando!
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -57,14 +78,25 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1715094880256
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []
     onFinish:
       m_PersistentCalls:
         m_Calls: []
-  - dialogue: 'Cuidado con esas corrupciones! '
-    text:
+  - text:
       m_TableReference:
         m_TableCollectionName: GUID:f341d0f68137e6942848c85f167e2328
       m_TableEntryReference:
@@ -73,6 +105,18 @@ MonoBehaviour:
       m_FallbackState: 0
       m_WaitForCompletion: 0
       m_LocalVariables: []
+    dialogue:
+      m_TableReference:
+        m_TableCollectionName: 
+        m_TableCollectionNameGuid: f4a21570c259ab04fb0a34f03ed4cac9
+      m_LocaleOverride:
+        m_Code: 
+      m_EnableFallback: 1
+      m_TableEntryReference:
+        m_KeyId: 1815821090816
+        m_Key: 
+      m_LocalVariables:
+        m_Variables: []
     onStart:
       m_PersistentCalls:
         m_Calls: []

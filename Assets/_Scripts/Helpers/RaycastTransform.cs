@@ -1,12 +1,13 @@
 using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
-public class RaycastTransform : MonoBehaviour
+public partial class RaycastTransform : MonoBehaviour
 {
-    public static Vector2 ScreenPosition = Vector2.zero;
-    public static Vector2 CenteredMousePos = Vector2.zero;
+    [AutoStaticsCleanup] public static Vector2 ScreenPosition = Vector2.zero;
+    [AutoStaticsCleanup] public static Vector2 CenteredMousePos = Vector2.zero;
 
     [SerializeField] private Camera cam;
     [SerializeField] private float dragThreshold = 5;

@@ -1,0 +1,246 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Dialogues Abust_es
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: es
+  m_SharedData: {fileID: 11400000, guid: fd07d408258413345b347d79270a14ef, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 3653753260119949330
+  - rid: 3653753260119949331
+  - rid: 3653753260119949332
+  - rid: 3653753260119949333
+  - rid: 3653753260119949334
+  - rid: 3653753260119949335
+  - rid: 3653753260119949336
+  - rid: 3653753260119949337
+  - rid: 3653753260119949338
+  - rid: 3653753260119949339
+  - rid: 3653753260119949340
+  - rid: 3653753260119949341
+  - rid: 3653753260119949342
+  - rid: 3653753260119949343
+  - rid: 3653753260119949344
+  - rid: 3653753260119949345
+  - rid: 3653753260119949346
+  - rid: 3653753260119949347
+  - rid: 3653753260119949348
+  - rid: 3653753260119949349
+  - rid: 3653753260119949350
+  - rid: 3653753260119949351
+  - rid: 3653753260119949352
+  - rid: 3653753260119949353
+  - rid: 3653753260119949354
+  - rid: 3653753260119949355
+  - rid: 3653753260119949356
+  - rid: 3653753260119949357
+  references:
+    version: 2
+    RefIds:
+    - rid: 3653753260119949330
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 59724726272
+        m_Metadata:
+          m_Items: []
+        m_Value: "Aun esta muy corrupto este archivo     \nMejor intentemos el anterior! "
+    - rid: 3653753260119949331
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 579684204544
+        m_Metadata:
+          m_Items: []
+        m_Value: "Lo logramos Usuario-kun!                 \n\nTodos tus dibujos quedaron salvados          \nMuchas gracias :3"
+    - rid: 3653753260119949332
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 698479476736
+        m_Metadata:
+          m_Items: []
+        m_Value: Puedes volver a ver tus dibujos en cualquier momento
+    - rid: 3653753260119949333
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 870961840128
+        m_Metadata:
+          m_Items: []
+        m_Value: "Genial salvamos tu dibujo Usuario-kun!     \n\nAhora cierra el programa y vamos por los demas!"
+    - rid: 3653753260119949334
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 972384305152
+        m_Metadata:
+          m_Items: []
+        m_Value: Que bonito!
+    - rid: 3653753260119949335
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1098624466944
+        m_Metadata:
+          m_Items: []
+        m_Value: :3
+    - rid: 3653753260119949336
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1199094824960
+        m_Metadata:
+          m_Items: []
+        m_Value: Guauu!
+    - rid: 3653753260119949337
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1284352442368
+        m_Metadata:
+          m_Items: []
+        m_Value: Re bonito
+    - rid: 3653753260119949338
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1357027147776
+        m_Metadata:
+          m_Items: []
+        m_Value: Que lindo!
+    - rid: 3653753260119949339
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1489948835840
+        m_Metadata:
+          m_Items: []
+        m_Value: Recuerda las corrupciones!
+    - rid: 3653753260119949340
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1645633011712
+        m_Metadata:
+          m_Items: []
+        m_Value: Ve con cuidado
+    - rid: 3653753260119949341
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1715094880256
+        m_Metadata:
+          m_Items: []
+        m_Value: Yo te ire avisando!
+    - rid: 3653753260119949342
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1815821090816
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Cuidado con esas corrupciones! '
+    - rid: 3653753260119949343
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2412767019008
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA1Ten cuidado usuario-kun!"
+    - rid: 3653753260119949344
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2494430117888
+        m_Metadata:
+          m_Items: []
+        m_Value: Cuidado!!!
+    - rid: 3653753260119949345
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2557353066496
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA1Una corrupci\xF3n!"
+    - rid: 3653753260119949346
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2639943106560
+        m_Metadata:
+          m_Items: []
+        m_Value: Oooh noo ...
+    - rid: 3653753260119949347
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2713729302528
+        m_Metadata:
+          m_Items: []
+        m_Value: Hasta aqui llegamos usuario-kun :c
+    - rid: 3653753260119949348
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2800220045312
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA1Usuario-kun!"
+    - rid: 3653753260119949349
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2945040973824
+        m_Metadata:
+          m_Items: []
+        m_Value: Tengo miedooo TnT
+    - rid: 3653753260119949350
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3039609946112
+        m_Metadata:
+          m_Items: []
+        m_Value: ":\xB4c"
+    - rid: 3653753260119949351
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3084979732480
+        m_Metadata:
+          m_Items: []
+        m_Value: "Usuario-kun.... detente! ( / \xB0\u0414 \xB0;) /"
+    - rid: 3653753260119949352
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3162205257728
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xA1Hola Usuario-kun! Soy Abust, tu antivirus          \n\nTe veo bastante preocupado por tus archivos, todos est\xE1n corruptos, parece que un virus los infect\xF3 e hizo que se da\xF1aran."
+    - rid: 3653753260119949353
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3349501902848
+        m_Metadata:
+          m_Items: []
+        m_Value: "Es muy extra\xF1o, pero creo que puede haber una soluci\xF3n para que los recuperes."
+    - rid: 3653753260119949354
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3429298536448
+        m_Metadata:
+          m_Items: []
+        m_Value: "\xBFNo te parece esto como las mascaras que tu usas al dibujar?          \n\nNo puedo pasar sobre el archivo para liberarlo yo solo, pero quiz\xE1s tu puedas limpiar la mascara con tu l\xE1piz para hacerme camino."
+    - rid: 3653753260119949355
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3535498313728
+        m_Metadata:
+          m_Items: []
+        m_Value: "As\xED que ve dibujando sobre el canvas, por donde limpies puedes moverme para as\xED pasar al otro lado y salvar tu dibujo, Pero ten cuidado!          \n\nHay partes que est\xE1n muy da\xF1adas y si te acercas, no puedo asegurarme de protegerte!"
+    - rid: 3653753260119949356
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3798246293504
+        m_Metadata:
+          m_Items: []
+        m_Value: "Puedes cambiar el tama\xF1o del p\xEDncel aqui para yo tener mas espacio para pasar, pero cuidado que asi puedes toparte con corrupciones mas facilmente."
+    - rid: 3653753260119949357
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3900000108544
+        m_Metadata:
+          m_Items: []
+        m_Value: "- Con el Mouse limpias la m\xE1scara     \n- Con las Flechas mueves a Abust     \n- Puedes cambiar el tama\xF1o del pincel    "

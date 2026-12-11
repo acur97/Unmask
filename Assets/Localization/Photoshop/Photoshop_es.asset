@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 19402, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Photoshop_es
+  m_EditorClassIdentifier: UnityEngine.dll::Unity.Localization.ResourceTable
+  m_LocaleCode: es
+  m_SharedData: {fileID: 11400000, guid: c0edd6a5fcdde0b428f31cb7f68b5a25, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_Entries:
+  - rid: 3653753260119949405
+  - rid: 3653753260119949406
+  - rid: 3653753260119949407
+  - rid: 3653753260119949408
+  - rid: 3653753260119949409
+  - rid: 3653753260119949410
+  - rid: 3653753260119949411
+  - rid: 3653753260119949412
+  - rid: 3653753260119949413
+  - rid: 3653753260119949414
+  - rid: 3653753260119949415
+  - rid: 3653753260119949416
+  - rid: 3653753260119949417
+  - rid: 3653753260119949418
+  - rid: 3653753260119949419
+  - rid: 3653753260119949420
+  - rid: 3653753260119949421
+  references:
+    version: 2
+    RefIds:
+    - rid: 3653753260119949405
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 1151770492928
+        m_Metadata:
+          m_Items: []
+        m_Value: Archivo
+    - rid: 3653753260119949406
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2401295597568
+        m_Metadata:
+          m_Items: []
+        m_Value: "Edici\xF3n"
+    - rid: 3653753260119949407
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2469360762880
+        m_Metadata:
+          m_Items: []
+        m_Value: Imagen
+    - rid: 3653753260119949408
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2543172124672
+        m_Metadata:
+          m_Items: []
+        m_Value: Capa
+    - rid: 3653753260119949409
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2855844904960
+        m_Metadata:
+          m_Items: []
+        m_Value: Texto
+    - rid: 3653753260119949410
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 2955484790784
+        m_Metadata:
+          m_Items: []
+        m_Value: "Selecci\xF3n"
+    - rid: 3653753260119949411
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3014104383488
+        m_Metadata:
+          m_Items: []
+        m_Value: Filtro
+    - rid: 3653753260119949412
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3073109852160
+        m_Metadata:
+          m_Items: []
+        m_Value: Vista
+    - rid: 3653753260119949413
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3143821623296
+        m_Metadata:
+          m_Items: []
+        m_Value: Plugins
+    - rid: 3653753260119949414
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3288780963840
+        m_Metadata:
+          m_Items: []
+        m_Value: Ventana
+    - rid: 3653753260119949415
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 3361141096448
+        m_Metadata:
+          m_Items: []
+        m_Value: Ayuda
+    - rid: 3653753260119949416
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 4816107405312
+        m_Metadata:
+          m_Items: []
+        m_Value: "Tama\xF1o:"
+    - rid: 3653753260119949417
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 5219905634304
+        m_Metadata:
+          m_Items: []
+        m_Value: 'Opacidad:'
+    - rid: 3653753260119949418
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 39356943237120
+        m_Metadata:
+          m_Items: []
+        m_Value: '{fileTitle} 100% (Capa 1, RGB/8#)'
+    - rid: 3653753260119949419
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 40018343034880
+        m_Metadata:
+          m_Items: []
+        m_Value: Canales
+    - rid: 3653753260119949420
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 40115231457280
+        m_Metadata:
+          m_Items: []
+        m_Value: Rutas
+    - rid: 3653753260119949421
+      type: {class: StringEntry, ns: Unity.Localization, asm: UnityEngine.LocalizationRuntimeModule}
+      data:
+        m_KeyId: 40264661925888
+        m_Metadata:
+          m_Items: []
+        m_Value: Normal

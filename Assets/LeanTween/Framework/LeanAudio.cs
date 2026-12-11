@@ -1,4 +1,5 @@
 
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 public class LeanAudioStream
@@ -37,15 +38,15 @@ public class LeanAudioStream
 * @class LeanAudio
 * @constructor
 */
-public class LeanAudio : object
+public partial class LeanAudio : object
 {
 
-    public static float MIN_FREQEUNCY_PERIOD = 0.000115f;
-    public static int PROCESSING_ITERATIONS_MAX = 50000;
-    public static float[] generatedWaveDistances;
-    public static int generatedWaveDistancesCount = 0;
+    [AutoStaticsCleanup] public static float MIN_FREQEUNCY_PERIOD = 0.000115f;
+    [AutoStaticsCleanup] public static int PROCESSING_ITERATIONS_MAX = 50000;
+    [AutoStaticsCleanup] public static float[] generatedWaveDistances;
+    [AutoStaticsCleanup] public static int generatedWaveDistancesCount = 0;
 
-    private static float[] longList;
+    [AutoStaticsCleanup] private static float[] longList;
 
     public static LeanAudioOptions options()
     {

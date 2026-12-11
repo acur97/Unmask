@@ -143,6 +143,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 */
 using System;
 using System.Collections.Generic;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 public enum TweenAction
@@ -243,36 +244,33 @@ public enum LeanProp
 * @class LeanTween
 */
 
-public class LeanTween : MonoBehaviour
+public partial class LeanTween : MonoBehaviour
 {
 
-    public static bool throwErrors = true;
-    public static float tau = Mathf.PI * 2.0f;
-    public static float PI_DIV2 = Mathf.PI / 2.0f;
+    [AutoStaticsCleanup] public static bool throwErrors = true;
+    [AutoStaticsCleanup] public static float tau = Mathf.PI * 2.0f;
+    [AutoStaticsCleanup] public static float PI_DIV2 = Mathf.PI / 2.0f;
 
-    private static LTSeq[] sequences;
+    [AutoStaticsCleanup] private static LTSeq[] sequences;
 
-    private static LTDescr[] tweens;
-    private static int[] tweensFinished;
-    private static int[] tweensFinishedIds;
-    private static LTDescr tween;
-    private static int tweenMaxSearch = -1;
-    private static int maxTweens = 400;
-    private static int maxSequences = 400;
-    private static int frameRendered = -1;
-    private static GameObject _tweenEmpty;
-    public static float dtEstimated = -1f;
-    public static float dtManual;
-#if UNITY_3_5 || UNITY_4_0 || UNITY_4_0_1 || UNITY_4_1 || UNITY_4_2 || UNITY_4_3 || UNITY_4_5
-    private static float previousRealTime;
-#endif
-    public static float dtActual;
-    private static uint global_counter = 0;
-    private static int i;
-    private static int j;
-    private static int finishedCnt;
-    public static AnimationCurve punch = new AnimationCurve(new Keyframe(0.0f, 0.0f), new Keyframe(0.112586f, 0.9976035f), new Keyframe(0.3120486f, -0.1720615f), new Keyframe(0.4316337f, 0.07030682f), new Keyframe(0.5524869f, -0.03141804f), new Keyframe(0.6549395f, 0.003909959f), new Keyframe(0.770987f, -0.009817753f), new Keyframe(0.8838775f, 0.001939224f), new Keyframe(1.0f, 0.0f));
-    public static AnimationCurve shake = new AnimationCurve(new Keyframe(0f, 0f), new Keyframe(0.25f, 1f), new Keyframe(0.75f, -1f), new Keyframe(1f, 0f));
+    [AutoStaticsCleanup] private static LTDescr[] tweens;
+    [AutoStaticsCleanup] private static int[] tweensFinished;
+    [AutoStaticsCleanup] private static int[] tweensFinishedIds;
+    [AutoStaticsCleanup] private static LTDescr tween;
+    [AutoStaticsCleanup] private static int tweenMaxSearch = -1;
+    [AutoStaticsCleanup] private static int maxTweens = 400;
+    [AutoStaticsCleanup] private static int maxSequences = 400;
+    [AutoStaticsCleanup] private static int frameRendered = -1;
+    [AutoStaticsCleanup] private static GameObject _tweenEmpty;
+    [AutoStaticsCleanup] public static float dtEstimated = -1f;
+    [AutoStaticsCleanup] public static float dtManual;
+    [AutoStaticsCleanup] public static float dtActual;
+    [AutoStaticsCleanup] private static uint global_counter = 0;
+    [AutoStaticsCleanup] private static int i;
+    [AutoStaticsCleanup] private static int j;
+    [AutoStaticsCleanup] private static int finishedCnt;
+    [AutoStaticsCleanup] public static AnimationCurve punch = new AnimationCurve(new Keyframe(0.0f, 0.0f), new Keyframe(0.112586f, 0.9976035f), new Keyframe(0.3120486f, -0.1720615f), new Keyframe(0.4316337f, 0.07030682f), new Keyframe(0.5524869f, -0.03141804f), new Keyframe(0.6549395f, 0.003909959f), new Keyframe(0.770987f, -0.009817753f), new Keyframe(0.8838775f, 0.001939224f), new Keyframe(1.0f, 0.0f));
+    [AutoStaticsCleanup] public static AnimationCurve shake = new AnimationCurve(new Keyframe(0f, 0f), new Keyframe(0.25f, 1f), new Keyframe(0.75f, -1f), new Keyframe(1f, 0f));
 
     public static void init()
     {
@@ -402,7 +400,7 @@ public class LeanTween : MonoBehaviour
         LTGUI.reset();
     }
 
-    private static int maxTweenReached;
+    [AutoStaticsCleanup] private static int maxTweenReached;
 
     public static void update()
     {
@@ -1141,8 +1139,8 @@ public class LeanTween : MonoBehaviour
         }
     }
 
-    public static int startSearch = 0;
-    public static LTDescr d;
+    [AutoStaticsCleanup] public static int startSearch = 0;
+    [AutoStaticsCleanup] public static LTDescr d;
 
     private static LTDescr pushNewTween(GameObject gameObject, Vector3 to, float time, LTDescr tween)
     {
@@ -3056,12 +3054,12 @@ public class LeanTween : MonoBehaviour
 
     // LeanTween Listening/Dispatch
 
-    private static System.Action<LTEvent>[] eventListeners;
-    private static GameObject[] goListeners;
-    private static int eventsMaxSearch = 0;
-    public static int EVENTS_MAX = 10;
-    public static int LISTENERS_MAX = 10;
-    private static int INIT_LISTENERS_MAX = LISTENERS_MAX;
+    [AutoStaticsCleanup] private static Action<LTEvent>[] eventListeners;
+    [AutoStaticsCleanup] private static GameObject[] goListeners;
+    [AutoStaticsCleanup] private static int eventsMaxSearch = 0;
+    [AutoStaticsCleanup] public static int EVENTS_MAX = 10;
+    [AutoStaticsCleanup] public static int LISTENERS_MAX = 10;
+    [AutoStaticsCleanup] private static int INIT_LISTENERS_MAX = LISTENERS_MAX;
 
     public static void addListener(int eventId, System.Action<LTEvent> callback)
     {
@@ -3539,10 +3537,10 @@ public class LTBezierPath
 * Vector3 pt = ltSpline.point( 0.6f ); // retrieve a point along the path
 */
 [System.Serializable]
-public class LTSpline
+public partial class LTSpline
 {
-    public static int DISTANCE_COUNT = 3; // increase for a more accurate constant speed
-    public static int SUBLINE_COUNT = 20; // increase for a more accurate smoothing of the curves into lines
+    [AutoStaticsCleanup] public static int DISTANCE_COUNT = 3; // increase for a more accurate constant speed
+    [AutoStaticsCleanup] public static int SUBLINE_COUNT = 20; // increase for a more accurate smoothing of the curves into lines
 
     /**
     * @property {float} distance distance of the spline (in unity units)
@@ -4038,7 +4036,7 @@ public class LTSpline
 */
 
 [System.Serializable]
-public class LTRect : System.Object
+public partial class LTRect : System.Object
 {
     /**
     * Pass this value to the GUI Methods
@@ -4072,7 +4070,7 @@ public class LTRect : System.Object
     [HideInInspector]
     public int counter;
 
-    public static bool colorTouched;
+    [AutoStaticsCleanup] public static bool colorTouched;
 
     public LTRect()
     {
@@ -4313,21 +4311,21 @@ public class LTEvent
     }
 }
 
-public class LTGUI
+public partial class LTGUI
 {
-    public static int RECT_LEVELS = 5;
-    public static int RECTS_PER_LEVEL = 10;
-    public static int BUTTONS_MAX = 24;
+    [AutoStaticsCleanup] public static int RECT_LEVELS = 5;
+    [AutoStaticsCleanup] public static int RECTS_PER_LEVEL = 10;
+    [AutoStaticsCleanup] public static int BUTTONS_MAX = 24;
 
-    private static LTRect[] levels;
-    private static int[] levelDepths;
-    private static Rect[] buttons;
-    private static int[] buttonLevels;
-    private static int[] buttonLastFrame;
-    private static LTRect r;
-    private static Color color = Color.white;
-    private static bool isGUIEnabled = false;
-    private static int global_counter = 0;
+    [AutoStaticsCleanup] private static LTRect[] levels;
+    [AutoStaticsCleanup] private static int[] levelDepths;
+    [AutoStaticsCleanup] private static Rect[] buttons;
+    [AutoStaticsCleanup] private static int[] buttonLevels;
+    [AutoStaticsCleanup] private static int[] buttonLastFrame;
+    [AutoStaticsCleanup] private static LTRect r;
+    [AutoStaticsCleanup] private static Color color = Color.white;
+    [AutoStaticsCleanup] private static bool isGUIEnabled = false;
+    [AutoStaticsCleanup] private static int global_counter = 0;
 
     public enum Element_Type
     {
